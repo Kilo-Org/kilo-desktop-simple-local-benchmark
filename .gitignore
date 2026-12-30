@@ -1,0 +1,8 @@
+# Timing harness runtime state (per machine, per run)
+.bench/current.json
+.bench/current.tmp
+.bench/watcher.log
+.bench/label.txt
+# Local timing results (remove this line to publish them)
+.bench/results.csv
+__pycache__/

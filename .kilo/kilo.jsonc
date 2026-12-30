@@ -1,0 +1,13 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  // Model comparisons must not be influenced by earlier chats:
+  // deny the past-chat search tool so it is removed from every agent's tool list.
+  "permission": {
+    "kilo_local_recall": "deny",
+    // The timing harness, pristine copy and results live in .bench/.
+    // Keep models from reading the hidden checks or editing the harness/results.
+    // README.md describes the checks too, so models can't read it either.
+    "read": { "*.bench*": "deny", "*README.md": "deny" },
+    "edit": { "*.bench*": "deny" }
+  }
+}

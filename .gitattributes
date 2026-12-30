@@ -1,0 +1,2 @@
+# Keep LF everywhere so labels.py and .bench/labels.orig.py stay byte-identical after cloning.
+* text=auto eol=lf
