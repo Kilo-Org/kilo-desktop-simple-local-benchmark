@@ -1,4 +1,4 @@
-# local-ai-test
+# kilo-desktop-simple-local-benchmark
 
 A small, repeatable bake-off for local coding models in [Kilo Desktop](https://kilo.ai). Every run sends a model the same prompt to fix the same tiny bug. A separate timing script records how long it took to produce a correct fix. Kilo's permission settings keep the model's file tools out of that script and its results, but they aren't a sandbox (see [Keeping runs independent](#keeping-runs-independent)).
 
@@ -50,7 +50,7 @@ Restart Kilo Desktop after installing Python or Git, or after changing PATH.
 1. In Kilo Desktop, choose **New workspace → Git URL** and enter:
 
    ```
-   https://github.com/owenprice-anaconda/local-ai-test.git
+   https://github.com/Kilo-Org/kilo-desktop-simple-local-benchmark.git
    ```
 
 2. In a terminal in the new workspace folder, run:
